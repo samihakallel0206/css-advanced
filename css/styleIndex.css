@@ -1,0 +1,159 @@
+* {
+  /* background-color: blue; */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("/font/Poppins/Poppins-Light.ttf") format("truetype");
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+/* barre de navigation */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 25px;
+  background-color: rgba(255, 228, 196, 0.251);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  #logo {
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+  }
+
+  .list {
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    list-style: none;
+  }
+  a {
+    text-decoration: none;
+    color: brown;
+    padding: 20px;
+    border-radius: 20px;
+    transition: all 0.2s;
+  }
+
+  a:hover {
+    /* background-color: rgb(255, 228, 196); */
+    font-size: larger;
+    color: blue;
+  }
+}
+/* -----------------------section HERO------------------------------ */
+
+.hero {
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
+
+  img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+  }
+  .parag {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin: 10px 10%; /*top-bottom rigth-left*/
+  }
+
+  p {
+    text-align: justify;
+    background-color: #d7c46d85;
+    padding: 10%;
+    border-radius: 3px;
+    box-shadow: 2px 1px 2px 1px #d7c46d3f;
+  }
+}
+
+/* ----------------------FOOTER----------------- */
+footer {
+  margin-top: 20%;
+  height: 100px;
+  background-color: beige;
+  position: relative;
+  padding: 3px;
+  p {
+    position: absolute;
+    top: 10px;
+    left: 45%;
+  }
+  .social {
+    position: absolute;
+    top: 40px;
+    left: 47%;
+  }
+}
+
+/* responsive */
+
+@media screen and (max-width: 576px) {
+  body {
+    background-color: rgba(255, 0, 0, 0.104);
+  }
+  nav{
+    display: block;
+    position:static;
+    #logo{
+      display: block;
+      width: 50px;
+      height: 50px;
+      margin: auto;
+     
+
+    }
+    .list{
+      display: block;
+      text-align: center;
+    }
+  }
+  footer{
+    display: none;
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width:768px){
+  body{
+    /* background-color: blue; */
+  }
+  footer {
+  /* background-color: chartreuse; */
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+
+
+  /* position:fixed;
+  bottom:0;
+  width: 100%; */
+  p{
+    text-align: center;
+    position:static
+  }
+  .social{
+    position:static;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+  }
+  
+
+  }
+}
